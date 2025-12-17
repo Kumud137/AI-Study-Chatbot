@@ -16,7 +16,7 @@ It is designed for beginners to understand how a chatbot works using **strings, 
 2. Open terminal/command prompt in the project folder.
 3. Run the chatbot:
    ```bash
-   python ChatBuddy.py
+   AI Study Buddy.py
    Start interacting with the bot. Type bye to exit.
 
 Technologies Used
